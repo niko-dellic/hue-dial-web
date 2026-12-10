@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>Hue Dial</title>
+    <link rel="manifest" href="/hue-dial-web/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/hue-dial-web/icons/dial-180.png" />
+    <link id="favicon" rel="icon" type="image/svg+xml" />
+    <script type="module" crossorigin src="/hue-dial-web/assets/index-Bz9t6Gmf.js"></script>
+    <link rel="stylesheet" crossorigin href="/hue-dial-web/assets/index-BouftsnL.css">
+  </head>
+  <body>
+    <main class="workbench">
+      <section class="dial" aria-labelledby="dial-view">
+        <div class="device">
+          <div class="dimming-ring">
+            <button type="button" id="rim" class="rim" aria-label="Brightness ring"
+                    title="Drag around the rim, scroll, or use the arrow keys to dim." disabled></button>
+            <svg class="brightness-progress" aria-hidden="true" focusable="false">
+              <circle id="brightness-arc" cx="50%" cy="50%" r="49.6%" pathLength="100" stroke-dasharray="0 100" />
+            </svg>
+          </div>
+          <div class="screen">
+            <h1 class="sr-only" id="dial-view">Home</h1>
+            <div id="launcher"></div>
+            <div id="picker" hidden>
+              <canvas id="orb-canvas" aria-label="Color orb"
+                      aria-description="Drag or use the arrow keys to rotate. Enter applies the color at the center."></canvas>
+              <span id="marker" class="marker" hidden></span>
+            </div>
+            <div id="color-unavailable" class="dial-message" hidden></div>
+            <div id="pager" class="screen-footer pager" role="group" aria-label="Pages" hidden>
+              <button type="button" id="previous" class="screen-button" aria-label="Previous page">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg>
+              </button>
+              <span id="page-number" aria-live="polite"></span>
+              <button type="button" id="next" class="screen-button" aria-label="Next page">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+              </button>
+            </div>
+            <p class="feedback" id="status" role="status">Loading rooms…</p>
+          </div>
+        </div>
+        <div class="dial-footer">
+          <div class="hardware-controls" role="group" aria-label="Simulated hardware buttons">
+            <button type="button" id="back" class="hardware-button" aria-label="Go back" disabled>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m12 19-7-7 7-7m-7 7h14" />
+              </svg>
+            </button>
+            <button type="button" id="power" class="hardware-button" role="switch" aria-checked="false"
+                    aria-label="Power" disabled>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2v10m-5.8-7a8.5 8.5 0 1 0 11.6 0" />
+              </svg>
+            </button>
+          </div>
+          <p class="connection" id="connection" role="status">Connecting</p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
