@@ -11,8 +11,8 @@
     <link rel="manifest" href="/hue-dial-web/manifest.webmanifest" />
     <link rel="apple-touch-icon" href="/hue-dial-web/icons/dial-180.png" />
     <link id="favicon" rel="icon" type="image/svg+xml" />
-    <script type="module" crossorigin src="/hue-dial-web/assets/index-BJ8VwEp4.js"></script>
-    <link rel="stylesheet" crossorigin href="/hue-dial-web/assets/index-DRMvRZwj.css">
+    <script type="module" crossorigin src="/hue-dial-web/assets/index-1k0Cx6DB.js"></script>
+    <link rel="stylesheet" crossorigin href="/hue-dial-web/assets/index-vBTzjZaM.css">
   </head>
   <body>
     <main class="workbench">
@@ -26,6 +26,9 @@
             </svg>
           </div>
           <div class="screen">
+            <div class="startup-beam" id="startup-beam" aria-hidden="true">
+              <span class="startup-beam-glow"></span>
+            </div>
             <h1 class="sr-only" id="dial-view">Home</h1>
             <div id="launcher"></div>
             <div id="picker" hidden>
@@ -43,7 +46,7 @@
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
               </button>
             </div>
-            <p class="feedback" id="status" role="status">Loading rooms…</p>
+            <p class="feedback sr-only" id="status" role="status">Loading rooms…</p>
           </div>
         </div>
         <div class="dial-footer">
