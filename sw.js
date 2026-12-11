@@ -1,8 +1,8 @@
 
 const scope = new URL(self.registration.scope);
 const prefix = "hue-dial-shell-" + encodeURIComponent(scope.pathname) + "-";
-const cacheName = prefix + "7c39e9559d968a25";
-const shell = ["index.html","assets/demo-transport-Dh7ZfdFp.js","assets/index-BAH7JiZe.css","assets/index-CU0sNfvh.js","assets/orb-renderer-CB65ClaK.js"].map((file) => new URL(file, scope).pathname);
+const cacheName = prefix + "fb7c8bb5b3490131";
+const shell = ["index.html","assets/demo-transport-C826xqNA.js","assets/index-BAH7JiZe.css","assets/index-hpIXlKRH.js","assets/orb-renderer-BJAW0K7p.js"].map((file) => new URL(file, scope).pathname);
 const home = shell[0];
 
 self.addEventListener("install", (event) => {
